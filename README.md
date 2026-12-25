@@ -7,6 +7,16 @@ Sun 24 Sag : Moon 14 Pis
 Vxii A.L.
 ```
 
+## Prerequisites
+
+Termux is the app where the commands run. Install it from [F-Droid](https://f-droid.org/packages/com.termux/) or [GitHub](https://github.com/termux/termux-app/releases).
+
+Node.js runs the script. Install it inside Termux:
+
+```sh
+pkg install nodejs
+```
+
 ## 1. Install Node.js and thelematime
 
 Open Termux and run:
